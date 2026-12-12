@@ -1,8 +1,8 @@
 {
-  "status": "NO",
-  "status_message": "Hurricane Ridge Road remains closed Monday through Thursday during the winter season. The road is expected to reopen on Friday 12/11 at 9:00 AM, weather and road conditions permitting. Vehicles may still access the Heart o' the Hills campground and trailheads.",
-  "last_updated": "Updated Today at 5:44 AM PST",
-  "weather_temp": "24°F",
-  "weather_wind": "14 mph W",
+  "status": "YES",
+  "status_message": "Hurricane Ridge Road closes to uphill traffic at 4:00 pm. All vehicles must be below the gate at Heart o' the Hills by 5:00 pm. The road is expected to open at 9:00 am tomorrow (Saturday, 12/12).",
+  "last_updated": "Updated Today at 10:45 PM PST",
+  "weather_temp": "16°F",
+  "weather_wind": "7 mph WSW",
   "webcam_url": "https://www.nps.gov/webcams-olym/hrparkinglot.jpg"
 }
