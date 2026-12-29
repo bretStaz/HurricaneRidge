@@ -1,8 +1,8 @@
 {
-  "status": "NO",
-  "status_message": "Hurricane Ridge Road remains closed today due to hazardous wind conditions and a power outage. The snow removal equipment was repaired yesterday, 12/27.",
-  "last_updated": "Updated Today at 3:52 AM PST",
-  "weather_temp": "27°F",
-  "weather_wind": "12 mph SSE",
+  "status": "YES",
+  "status_message": "Hurricane Ridge Road is open today. The road will open at 9am and close to uphill traffic at 4pm. The road may close earlier due to weather conditions. All vehicles are required to carry tire chains.",
+  "last_updated": "Updated Today at 11:14 AM PST",
+  "weather_temp": "31°F",
+  "weather_wind": "17 to 35 mph SSE",
   "webcam_url": "https://www.nps.gov/webcams-olym/hrparkinglot.jpg"
 }
