@@ -1,8 +1,8 @@
 {
-  "status": "YES",
-  "status_message": "Hurricane Ridge Road is open today. The road will open at 9am and close to uphill traffic at 4pm. The road may close earlier due to weather conditions. All vehicles are required to carry tire chains.",
-  "last_updated": "Updated Today at 11:14 AM PST",
+  "status": "NO",
+  "status_message": "Hurricane Ridge Road is closed at the Heart o' the Hills entrance station due to hazardous conditions.",
+  "last_updated": "Updated Today at 4:37 PM PST",
   "weather_temp": "31°F",
-  "weather_wind": "17 to 35 mph SSE",
+  "weather_wind": "30 to 33 mph S",
   "webcam_url": "https://www.nps.gov/webcams-olym/hrparkinglot.jpg"
 }
